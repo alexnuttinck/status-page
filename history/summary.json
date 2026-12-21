@@ -13,7 +13,7 @@
     "time": 355,
     "timeDay": 216,
     "timeWeek": 282,
-    "timeMonth": 342,
+    "timeMonth": 345,
     "timeYear": 355,
     "dailyMinutesDown": {}
   },
@@ -22,16 +22,16 @@
     "url": "https://www.lepressoir.be/",
     "icon": "https://icons.duckduckgo.com/ip3/www.lepressoir.be.ico",
     "slug": "le-pressoir",
-    "status": "up",
+    "status": "down",
     "uptime": "99.95%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.09%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "98.08%",
     "uptimeMonth": "99.56%",
     "uptimeYear": "99.88%",
     "time": 940,
     "timeDay": 1015,
     "timeWeek": 783,
-    "timeMonth": 817,
+    "timeMonth": 825,
     "timeYear": 955,
     "dailyMinutesDown": {
       "2026-02-03": 20,
@@ -40,7 +40,8 @@
       "2026-06-18": 94,
       "2026-06-29": 20,
       "2026-09-24": 287,
-      "2026-12-18": 193
+      "2026-12-18": 193,
+      "2026-12-21": 0
     }
   },
   {
@@ -57,7 +58,7 @@
     "time": 1189,
     "timeDay": 1356,
     "timeWeek": 1306,
-    "timeMonth": 1400,
+    "timeMonth": 1409,
     "timeYear": 1199,
     "dailyMinutesDown": {
       "2025-12-22": 16,
