@@ -22,13 +22,13 @@
     "url": "https://www.lepressoir.be/",
     "icon": "https://icons.duckduckgo.com/ip3/www.lepressoir.be.ico",
     "slug": "le-pressoir",
-    "status": "up",
+    "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "67.71%",
+    "uptimeDay": "84.16%",
     "uptimeWeek": "93.47%",
     "uptimeMonth": "98.50%",
     "uptimeYear": "99.79%",
-    "time": 940,
+    "time": 941,
     "timeDay": 822,
     "timeWeek": 793,
     "timeMonth": 827,
@@ -41,7 +41,8 @@
       "2026-06-29": 20,
       "2026-09-24": 287,
       "2026-12-18": 193,
-      "2026-12-21": 465
+      "2026-12-21": 465,
+      "2026-12-22": 0
     }
   },
   {
